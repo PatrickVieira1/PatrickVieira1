@@ -36,3 +36,11 @@ From then on it was a lot of development, and it still is. The boring stuff auto
 - [map_reducer_python](https://github.com/PatrickVieira1/map_reducer_python): MapReduce from first principles in Python
 - [mlops-zoomcamp-project](https://github.com/PatrickVieira1/mlops-zoomcamp-project): end to end ML pipeline project
 - [dataengineering-zoomcamp](https://github.com/PatrickVieira1/dataengineering-zoomcamp): Data Engineering Zoomcamp work
+
+## GitHub stats
+
+![Patrick's GitHub stats](https://github-readme-stats.vercel.app/api?username=PatrickVieira1&show_icons=true&hide_border=true&count_private=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickVieira1&layout=compact&hide_border=true)
+
+![GitHub streak](https://streak-stats.demolab.com?user=PatrickVieira1&hide_border=true)
