@@ -39,8 +39,12 @@ From then on it was a lot of development, and it still is. The boring stuff auto
 
 ## GitHub stats
 
-![Patrick's GitHub stats](https://github-readme-stats.vercel.app/api?username=PatrickVieira1&show_icons=true&hide_border=true&count_private=true)
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PatrickVieira1&theme=default)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickVieira1&layout=compact&hide_border=true)
+![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PatrickVieira1&theme=default)
+
+![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PatrickVieira1&theme=default)
 
 ![GitHub streak](https://streak-stats.demolab.com?user=PatrickVieira1&hide_border=true)
+
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=PatrickVieira1&hide_border=true)
